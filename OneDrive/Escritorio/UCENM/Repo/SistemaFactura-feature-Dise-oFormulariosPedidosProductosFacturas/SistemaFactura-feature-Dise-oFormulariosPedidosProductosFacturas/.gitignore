@@ -1,0 +1,11 @@
+# Archivos de depuración y compilación
+[Bb]in/
+[Oo]bj/
+*.exe
+*.pdb
+
+# Caché de Visual Studio (carpeta .vs/)
+**/.vs/
+
+# (Librerías de NuGet)
+packages/
